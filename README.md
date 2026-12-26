@@ -1,2 +1,0 @@
-# git-proj
-Git-hello!
